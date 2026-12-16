@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Imperial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENU -->
+     <nav>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#inicio">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#precos">Preços</a>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#contato">Contato</a>
+</nav>
+    <header>
+        <nav class="menu">
+            <div class="logo">IMPERIAL.</div>
+
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- INÍCIO -->
+    <section id="inicio" class="inicio">
+        <p class="subtitulo">ESTILO E PERSONALIDADE</p>
+
+        <h1>BARBEARIA IMPERIAL</h1>
+
+        <p>Seu estilo começa aqui.</p>
+
+        <a href="#servicos" class="botao">
+            CONHEÇA NOSSOS SERVIÇOS
+        </a>
+         <a href="#servicos" class="botao">
+            AGENDAR HORÁRIO
+        </a>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="secao">
+        <h2>NOSSOS SERVIÇOS</h2>
+
+        <div class="servicos">
+            <div class="card">
+                <h3>Corte masculino</h3>
+                <p>Estilo e precisão.</p>
+                <span>R$ 35,00</span>
+            </div>
+
+            <div class="card">
+                <h3>Barba</h3>
+                <p>Cuidado e acabamento.</p>
+                <span>R$ 25,00</span>
+            </div>
+
+            <div class="card">
+                <h3>Corte + Barba</h3>
+                <p>Visual completo.</p>
+                <span>R$ 50,00</span>
+            </div>
+        </div>
+    </section>
+    <section id="precos">
+    <h2>NOSSOS PREÇOS</h2>
+
+    <div class="servico">
+        <h3>Corte tradicional</h3>
+        <p>R$ 35,00</p>
+    </div>
+
+    <div class="servico">
+        <h3>Barba</h3>
+        <p>R$ 20,00</p>
+    </div>
+
+    <div class="servico">
+        <h3>Corte + Barba</h3>
+        <p>R$ 50,00</p>
+    </div>
+</section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao sobre">
+        <h2>SOBRE A IMPERIAL</h2>
+        <p>
+            Um espaço dedicado ao estilo, qualidade
+            e cuidado com cada cliente.
+        </p>
+    </section>
+
+    <!-- CONTATO -->     
+     <h2>AGENDE SEU HORÁRIO</h2>
+
+<form id="agendamento">
+    <input type="text" placeholder="Seu nome" required>
+
+    <select required>
+        <option value="">Escolha um serviço</option>
+        <option>Corte tradicional</option>
+        <option>Barba</option>
+        <option>Corte + Barba</option>
+    </select>
+
+    <input type="date" required>
+
+    <input type="time" required>
+
+    <button type="submit" class="botao">
+        AGENDAR
+    </button>
+</form>
+    <section id="contato" class="secao">
+        <a href="https://wa.me/5551995945064"
+   target="_blank"
+   class="botao">
+   FALAR PELO WHATSAPP
+</a>
+        <h2>FALE CONOSCO</h2>
+        <p>Entre em contato e venha conhecer nossa barbearia.</p>
+    </section>
+<section id="avaliacoes">
+    <h2>O QUE NOSSOS CLIENTES DIZEM</h2>
+
+    <div class="avaliacao">
+        <h3>João Silva</h3>
+        <p>★★★★★</p>
+        <p>Excelente atendimento e corte impecável!</p>
+    </div>
+
+    <div class="avaliacao">
+        <h3>Pedro Santos</h3>
+        <p>★★★★★</p>
+        <p>Ambiente moderno e profissionais excelentes!</p>
+    </div>
+
+    <div class="avaliacao">
+        <h3>Lucas Oliveira</h3>
+        <p>★★★★★</p>
+        <p>Gostei muito do resultado. Recomendo!</p>
+    </div>
+</section>
+    <footer>
+        <p>© 2026 Barbearia Imperial</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+   HORÁRIO FUNCIONAMENTO
+  <div class="horarios">
+    <h3>HORÁRIO DE FUNCIONAMENTO</h3>
+    <p>Segunda a sexta: 09h às 19h</p>
+    <p>Sábado: 09h às 17h</p>
+    <p>Domingo: Fechado</p>
+</div>
+.horarios {
+    text-align: center;
+    margin: 50px auto;
+    padding: 25px;
+    background: #202020;
+    border-radius: 8px;
+    max-width: 450px;
+}
+
+.horarios h3 {
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.horarios p {
+    color: #ccc;
+    margin: 10px;
+}
